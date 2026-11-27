@@ -9,7 +9,7 @@ last_name: Hamidullah
 contact_note: >
   Email is the most reliable way to reach me.
 description: > # the ">" symbol means to ignore newlines until "footer_text:"
-  Researcher in sign language translation and multimodal NLP at the University of Zurich and DFKI.
+  Postdoctoral researcher in sign language translation and multimodal NLP at the University of Zurich; PhD candidate at Saarland University (research at DFKI).
 footer_text: >
   Powered by <a href="https://jekyllrb.com/" target="_blank">Jekyll</a> with <a href="https://github.com/alshedivat/al-folio">al-folio</a> theme.
   Hosted by <a href="https://pages.github.com/" target="_blank">GitHub Pages</a>.

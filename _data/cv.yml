@@ -5,9 +5,10 @@ cv:
   location: Zurich, Switzerland / Saarbrücken, Germany
   image: ""
   summary: >
-    Researcher at the University of Zurich and at DFKI (Multilinguality and Language Technology),
-    Saarland Informatics Campus. I work on gloss-free sign language translation, multimodal
-    grounding, and evaluation.
+    Postdoctoral researcher at the University of Zurich. PhD candidate in Computer Science at
+    Saarland University (PhD-granting institution), with doctoral research carried out at DFKI
+    (Multilinguality and Language Technology). I work on gloss-free sign language translation,
+    multimodal grounding, and evaluation.
 
   social_networks:
     - network: GitHub
@@ -16,44 +17,58 @@ cv:
   sections:
     Experience:
       - company: University of Zurich
-        position: Researcher # TODO: your exact title and institute/department
+        position: Postdoctoral Researcher, Language, Technology and Accessibility group
         location: Zurich, Switzerland
         url: https://www.uzh.ch/
-        start_date: TODO
+        start_date: 2026
         end_date: present
         highlights:
-          - TODO — what you work on at UZH.
+          - Fluency between speech and signing (FluSS project).
+          - Maintains the AI service behind SignWise, the Swiss Deaf Federation's sign language e-learning platform.
 
       - company: German Research Center for Artificial Intelligence (DFKI)
         position: Researcher, Multilinguality and Language Technology (MLT)
         location: Saarland Informatics Campus, Saarbrücken, Germany
         url: https://www.dfki.de/en/web/research/research-departments/multilinguality-and-language-technology
-        start_date: 2021 # TODO: confirm your actual start year
-        end_date: present
+        start_date: 2021
+        end_date: 2026
         highlights:
           - Gloss-free sign language translation with sentence-embedding supervision.
           - Multilingual, language-agnostic SLT (SONAR-SLT).
           - Hallucination detection and visual grounding in SLT.
           - Contributor to the AVASAG German Sign Language translation project.
 
-    # TODO: fill in your degrees, institutions and dates. Left scaffolded rather
-    # than guessed at, since none of it was verifiable from public sources.
     Education:
-      - institution: TODO — university name
-        location: TODO — city, country
-        area: Computer Science / Computational Linguistics
-        studyType: PhD
-        start_date: TODO
-        end_date: TODO
+      - institution: Saarland University (PhD-granting institution)
+        location: Saarbrücken, Germany
+        area: Computer Science
+        studyType: PhD (Dr.-Ing.)
+        start_date: 2021
+        end_date: present
         highlights:
-          - "Thesis: gloss-free learning for sign language translation."
+          - "Thesis: Gloss-Free Learning in Sign Language Translation."
+          - Research carried out at DFKI (MLT), supervised by Prof. Josef van Genabith and Dr. Cristina España-Bonet.
 
-      - institution: TODO — university name
-        location: TODO — city, country
-        area: TODO
+      - institution: La Rochelle University
+        location: La Rochelle, France
+        area: Computer Science (Data Science)
         studyType: MSc
-        start_date: TODO
-        end_date: TODO
+        start_date: 2018
+        end_date: 2019
+
+      - institution: Vietnam National University
+        location: Hanoi, Vietnam
+        area: Computer Science (Intelligent Systems)
+        studyType: MSc
+        start_date: 2017
+        end_date: 2019
+
+      - institution: Higher Institute of Technology
+        location: Antsiranana, Madagascar
+        area: Computer Science (Networking & Telecommunications)
+        studyType: BSc
+        start_date: 2014
+        end_date: 2016
 
     Skills:
       - name: Research
@@ -71,7 +86,7 @@ cv:
         summary: "Fluent"
 
       - name: German
-        summary: "TODO — set your level"
+        summary: "B1–B2"
 
     Interests:
       - name: Research interests

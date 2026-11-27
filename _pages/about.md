@@ -2,7 +2,7 @@
 layout: about
 title: about
 permalink: /
-subtitle: Sign language translation · multimodal NLP · <a href="https://www.uzh.ch/">University of Zurich</a> &amp; <a href="https://www.dfki.de/en/web/research/research-departments/multilinguality-and-language-technology">DFKI MLT</a>
+subtitle: Sign language translation · multimodal NLP · <a href="https://www.uzh.ch/">University of Zurich</a> · PhD candidate at <a href="https://www.uni-saarland.de/">Saarland University</a>
 
 profile:
   align: right
@@ -11,7 +11,7 @@ profile:
   # TODO: add your institute/department and office at UZH
   more_info: >
     <p>University of Zurich, Switzerland</p>
-    <p>DFKI, Saarland Informatics Campus</p>
+    <p>Saarland University &amp; DFKI</p>
     <p>Saarbrücken, Germany</p>
 
 selected_papers: true # includes a list of papers marked as "selected={true}"
@@ -28,4 +28,4 @@ latest_posts:
   limit: 3 # leave blank to include all the blog posts
 ---
 
-I am a researcher in sign language translation and multimodal NLP at the [University of Zurich](https://www.uzh.ch/) and [DFKI MLT](https://www.dfki.de/en/web/research/research-departments/multilinguality-and-language-technology).
+I am a postdoctoral researcher in sign language translation and multimodal NLP at the [University of Zurich](https://www.uzh.ch/).
