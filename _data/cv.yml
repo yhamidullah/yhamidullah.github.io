@@ -5,7 +5,7 @@ cv:
   location: Zurich, Switzerland / Saarbrücken, Germany
   image: ""
   summary: >
-    Postdoctoral researcher at the University of Zurich. PhD candidate in Computer Science at
+    Postdoctoral researcher at the University of Zurich and researcher at DFKI. PhD candidate in Computer Science at
     Saarland University (PhD-granting institution), with doctoral research carried out at DFKI
     (Multilinguality and Language Technology). I work on gloss-free sign language translation,
     multimodal grounding, and evaluation.
@@ -31,7 +31,7 @@ cv:
         location: Saarland Informatics Campus, Saarbrücken, Germany
         url: https://www.dfki.de/en/web/research/research-departments/multilinguality-and-language-technology
         start_date: 2021
-        end_date: 2026
+        end_date: present
         highlights:
           - Gloss-free sign language translation with sentence-embedding supervision.
           - Multilingual, language-agnostic SLT (SONAR-SLT).
